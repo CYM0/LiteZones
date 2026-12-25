@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-**Windows 10/11 x64 · MITNC-1.0 许可证**
+**Windows 10/11 x64 · MITNC-1.1 许可证**
 
 轻格（LiteZones）是一款轻量级桌面窗口管理工具。按住 Shift 拖动窗口即可预览并吸附到屏幕分区，通过通知区域菜单管理布局和外观。
 
@@ -39,4 +39,4 @@
 
 ### 许可证
 
-轻格采用 MIT + NO CLAUDE License（MITNC-1.0），允许符合协议的使用、修改、分发及商业使用，但排除 Anthropic 及协议定义的相关主体。详见 [LICENSE](LICENSE) 和 [协议原始项目](https://github.com/the-shop/mitnc)。此前已依据 MIT 许可证获得的授权不受影响。
+轻格采用 MIT + No Capture License（MITNC-1.1），属于源码公开许可证（非 OSI 开源许可证），允许符合协议的使用、修改、分发及商业使用，但排除符合协议所定义的不对等科研限制或不对等 VIP 准入等条件的主体。详见 [LICENSE](LICENSE) 和 [协议原始项目](https://github.com/the-shop/mitnc)。此前已依据 MIT 许可证获得的授权不受影响。
