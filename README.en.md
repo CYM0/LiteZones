@@ -2,7 +2,7 @@
 
 [English](README.en.md) | [简体中文](README.md)
 
-**Windows 10/11 x64 · MITNC-1.0 License**
+**Windows 10/11 x64 · MITNC-1.1 License**
 
 LiteZones (轻格) is a lightweight desktop window manager that arranges application windows into reusable screen zones with a quick Shift-and-drag gesture. Use the notification-area menu to manage layouts and appearance.
 
@@ -39,4 +39,4 @@ LiteZones saves layouts, per-display snapping, appearance, and language preferen
 
 ### License
 
-LiteZones is licensed under the MIT + NO CLAUDE License (MITNC-1.0), permitting use, modification, distribution and commercial use subject to its exclusion of Anthropic and other defined Excluded Parties. See [LICENSE](LICENSE) and the [upstream license project](https://github.com/the-shop/mitnc). Previously granted MIT permissions remain unaffected.
+LiteZones is licensed under the MIT + No Capture License (MITNC-1.1), a source-available license (not OSI open source), permitting use, modification, distribution and commercial use subject to its exclusions for parties meeting the defined conditions, including asymmetric research restrictions or asymmetric VIP gating. See [LICENSE](LICENSE) and the [upstream license project](https://github.com/the-shop/mitnc). Previously granted MIT permissions remain unaffected.
